@@ -105,26 +105,26 @@ Candy theme:
 
 ~Student~
 
-4.3.1. LogInUI specifications
+### 4.3.1. LogInUI specifications
 
 <Write a bulleted list of the main UI components, input components and sections that you will need on each screen (make sure to think of the type of the data entered)>
 Text fields for input( username + password)
 logInButton : check if username and password correspond/exist
 signUpButton : takes user to signUpUI 
 
-4.3.2. signUpUI specifications
+### 4.3.2. signUpUI specifications
 
 <Write a bulleted list of all the UI components and input components that you will need on each screen (make sure to think of the type of the data entered)>
 Text fields(name, surname, grade, email,username, password)
 AddButton: adds all data in textfield to database
 
-4.3.3. ProfileUI specifications
+### 4.3.3. ProfileUI specifications
 
 <Write a bulleted list of all the UI components and input components that you will need on each screen (make sure to think of the type of the data entered)>
 Display information about user profile in text fields
 saveButton: Updates the information of the user profile
 
-4.3.4. MessagesUI specifications
+### 4.3.4. MessagesUI specifications
 
 <Write a bulleted list of all the UI components and input components that you will need on each screen (make sure to think of the type of the data entered)>
 [Help] 
@@ -133,14 +133,14 @@ Text area
 SaveButton: saves all information written in the text area to the database
 
 
-4.3.5. HistoryUI specifications
+### 4.3.5. HistoryUI specifications
 
 <Write a bulleted list of all the UI components and input components that you will need on each screen (make sure to think of the type of the data entered)>
 Displays all messages sent from and received by the students and admin
 
 ~Administrator ~
 
-4.3.6. MessagesUI specifications
+### 4.3.6. MessagesUI specifications
 
 <Write a bulleted list of all the UI components and input components that you will need on each screen (make sure to think of the type of the data entered)
 
@@ -148,7 +148,7 @@ Text-areas are available for the administrator to send replies to the students
 sendButton: saves data in text area to the database
 
 
-4.3.7. ChatUI specifications
+### 4.3.7. ChatUI specifications
 
 <Write a bulleted list of all the UI components and input components that you will need on each screen (make sure to think of the type of the data entered)
 All past “messages” are seen in the text area
