@@ -152,3 +152,64 @@ sendButton: saves data in text area to the database
 
 <Write a bulleted list of all the UI components and input components that you will need on each screen (make sure to think of the type of the data entered)
 All past “messages” are seen in the text area
+
+
+##5. Specifications of help
+
+<In the form of tooltips or a help screen, what 3 or so techniques will you use to give assist the user when they are stuck>
+
+There will be data validation/ types stated under data inputs
+There will be a general help page(screen) that states how the app itself works
+On each little screen, there will be a help label that will enable the users to click on it to reveal how that specific page functions.
+
+##6. Specifications of permanent data storage
+
+<Write a short description of what data needs to be stored in permanent storage. This should describe WHAT data needs to be stored not necessarily the EXACT layout in permanent storage and not what type of permanent storage will be used (don’t mention database/text files).>
+
+Student
+Name - the full name of the student.
+Grade - the grade and class the student is in.
+Email - the student’s @reddam.house email address
+Username - the student’s username
+Password - the student’s password
+
+Admin
+
+Admin - name of the administrator 
+Username - the username of the admin
+Password - the password of the admin
+
+Messages
+
+AdminSent - messages sent by the admin
+AdminReceived - messages received from the students
+StudentSent - messages sent to the admin
+StudentReceived - messages received from the admin
+
+##7. Hardware and software requirements
+
+###7.1 Programmer Requirements
+
+###7.1.1 Software
+Windows 7 Professional (and later versions) Operating System
+Java 15 or later versions
+Netbeans 12 or later versions
+Google Docs
+MySQL (get the proper name and version)
+Java MySQL Connector (get the proper name)
+###7.1.2 Hardware
+Processor: Intel ® CoreTM i3 – 3520M CPU @ 2.90GHz
+RAM: 8.00 GB
+Hard disk Space: Minimum 2 GB
+
+###7.2 User Requirements
+###7.2.1 Software
+Windows 7 Professional (and later versions) Operating System
+Java 15 or later versions
+Netbeans 12 or later versions
+###7.2.2 Hardware
+Processor: 1.90GHz or faster
+RAM: minimum 4.00 GB
+Hard disk Space: Minimum 50 MB
+
+
